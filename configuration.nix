@@ -47,9 +47,6 @@
     fwupd.enable = true;
     journald.extraConfig = "SyncIntervalSec=10s";
     openssh.enable = true;
-    desktopManager.plasma6.enable = true;
-    displayManager.sddm.enable = true;
-    displayManager.sddm.wayland.enable = true;
     printing.enable = true;
     input-remapper.enable = true;
     input-remapper.enableUdevRules = true;
@@ -84,8 +81,7 @@
     };
   };
 
-  ## XFCE TESTING BEGIN
-
+  ## XFCE i SDDM config
   services.xserver = {
     enable = true;
     desktopManager = {
@@ -93,17 +89,11 @@
       xfce.enable = true;
     };
   };
-  services.displayManager.defaultSession = "xfce";  
-
-  ## XFCE TESTING END
+  services.displayManager.defaultSession = "xfce";
+  services.displayManager.sddm.enable = true;
 
   # Dopustenje za propriatery programe
   nixpkgs.config.allowUnfree = true;
-
-  # Neke stvari za casting na KDE-u
-  xdg.portal.enable = true;
-  xdg.portal.extraPortals = [ pkgs.kdePackages.xdg-desktop-portal-kde ];
-  xdg.portal.config.common.default = [ "kde" ];
 
   # Graphics driveri
   hardware.graphics.enable = true;
@@ -121,25 +111,6 @@
 
   # POPIS SVIH PACKAGEOVA - OVO EDITIRAJ
   environment.systemPackages = with pkgs; [
-    # KDE Plasma stvari
-    kdePackages.discover
-    kdePackages.kcalc
-    kdePackages.kcharselect
-    kdePackages.kclock
-    kdePackages.kcolorchooser
-    kdePackages.kolourpaint
-    kdePackages.ksystemlog
-    kdePackages.sddm-kcm
-    kdePackages.isoimagewriter
-    kdePackages.partitionmanager
-    kdePackages.korganizer
-    kdePackages.kdenlive
-    kdiff3
-    hardinfo2
-    wayland-utils
-    wl-clipboard
-    nicotine-plus
-    
     # Korisni programi
     vlc
     firefox
@@ -148,6 +119,9 @@
     obs-studio
     proton-vpn
     qbittorrent
+    nicotine-plus
+    kdePackages.kdenlive
+    kdePackages.dolphin
 
     # Office programi
     thunderbird
