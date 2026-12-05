@@ -161,6 +161,7 @@
     libimobiledevice
     ifuse
     xfce4-battery-plugin
+    parted
   ];
 
   # Fontovi
