@@ -122,6 +122,7 @@
     nicotine-plus
     kdePackages.kdenlive
     kdePackages.dolphin
+    galculator
 
     # Office programi
     thunderbird
