@@ -163,6 +163,7 @@
     ifuse
     xfce4-battery-plugin
     parted
+    geany
   ];
 
   # Fontovi
