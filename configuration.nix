@@ -123,6 +123,7 @@
     kdePackages.kdenlive
     kdePackages.dolphin
     galculator
+    rnote
 
     # Office programi
     thunderbird
