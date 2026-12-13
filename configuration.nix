@@ -124,6 +124,7 @@
     kdePackages.dolphin
     galculator
     rnote
+    geogebra
 
     # Office programi
     thunderbird
