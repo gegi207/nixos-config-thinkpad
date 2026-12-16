@@ -50,6 +50,7 @@
     printing.enable = true;
     input-remapper.enable = true;
     input-remapper.enableUdevRules = true;
+    picom.enable = true;
     pipewire = {
       enable = true;
       pulse.enable = true;
@@ -166,6 +167,14 @@
     xfce4-battery-plugin
     parted
     geany
+
+    # XFCE themeovi
+    arc-theme
+    papirus-icon-theme
+    bibata-cursors
+    rofi
+    xfce4-whiskermenu-plugin
+    xfce4-docklike-plugin
   ];
 
   # Fontovi
@@ -173,7 +182,8 @@
     liberation_ttf_v2
     helvetica-neue-lt-std
     dejavu_fonts
-    nerd-fonts.meslo-lg
+    nerd-fonts.jetbrains-mono
+    inter
   ];
   fonts.fontDir.enable = true;
 
