@@ -56,6 +56,8 @@
         vSync = true;
         shadow = true;
         fade = true;
+        fadeDelta = 3;
+        fadeSteps = [ 0.03 0.03 ];
         settings = {
           corner-radius = 10;
           blur = {
