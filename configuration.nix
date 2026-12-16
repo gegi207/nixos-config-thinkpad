@@ -163,6 +163,7 @@
     steam
     prismlauncher
     lutris
+    heroic
 
     # Texting
     viber
