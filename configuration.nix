@@ -50,7 +50,20 @@
     printing.enable = true;
     input-remapper.enable = true;
     input-remapper.enableUdevRules = true;
-    picom.enable = true;
+    picom = {
+      enable = true;
+        backend = "glx";
+        vSync = true;
+        shadow = true;
+        fade = true;
+        settings = {
+          corner-radius = 10;
+          blur = {
+            method = "dual_kawase";
+            strength = 5;
+          };
+        };
+    };
     pipewire = {
       enable = true;
       pulse.enable = true;
