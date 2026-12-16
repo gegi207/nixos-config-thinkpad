@@ -4,6 +4,7 @@
   imports = [ 
     ./hardware-configuration.nix
     ./llama-search.nix
+    ./fortnite.nix
   ];
 
   # Boot postavke
