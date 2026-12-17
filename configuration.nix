@@ -5,6 +5,7 @@
     ./hardware-configuration.nix
     ./llama-search.nix
     ./fortnite.nix
+    ./claude-desktop.nix
   ];
 
   # Boot postavke
