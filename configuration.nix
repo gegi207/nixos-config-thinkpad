@@ -3,9 +3,7 @@
 {
   imports = [ 
     ./hardware-configuration.nix
-    ./llama-search.nix
-    ./fortnite.nix
-    ./claude-desktop.nix
+    # ./llama-search.nix
   ];
 
   # Boot postavke
@@ -47,7 +45,6 @@
   services = {
     usbmuxd.enable = true;
     fwupd.enable = true;
-    journald.extraConfig = "SyncIntervalSec=10s";
     openssh.enable = true;
     printing.enable = true;
     input-remapper.enable = true;
@@ -143,15 +140,13 @@
     galculator
     rnote
     geogebra
+    chatgpt
 
     # Office programi
     thunderbird
     libreoffice-qt
 
     # Programi za programiranje
-    jetbrains.pycharm
-    jetbrains.idea
-    jetbrains.clion
     vscode
     git
     sublime4
@@ -159,12 +154,12 @@
     gdb
     gnumake
     jdk25
+    thonny
 
     # Gaming
     steam
     prismlauncher
     lutris
-    heroic
 
     # Texting
     viber
@@ -198,7 +193,6 @@
   # Fontovi
   fonts.packages = with pkgs; [
     liberation_ttf_v2
-    helvetica-neue-lt-std
     dejavu_fonts
     nerd-fonts.jetbrains-mono
     inter
@@ -215,11 +209,6 @@
       openssl
     ];
   };
-
-  # VirtualBox
-  virtualisation.virtualbox.host.enable = true;
-  virtualisation.virtualbox.host.enableExtensionPack = true;
-  users.extraGroups.vboxusers.members = [ "gregor" ];
 
   # Autodelete za stare generacije
   nix.gc = {
