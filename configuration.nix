@@ -180,6 +180,7 @@
     xfce4-battery-plugin
     parted
     geany
+    kdePackages.kde-cli-tools
 
     # XFCE themeovi
     arc-theme
@@ -226,7 +227,7 @@
   users.users.gregor = {
     isNormalUser = true;
     shell = pkgs.zsh;
-    extraGroups = [ "wheel" "networkmanager" ];
+    extraGroups = [ "wheel" "networkmanager" "dialout" ];
     packages = with pkgs; [
       tree
     ];
