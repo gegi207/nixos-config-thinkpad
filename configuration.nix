@@ -141,6 +141,7 @@
     rnote
     geogebra
     chatgpt
+    pinta
 
     # Office programi
     thunderbird
