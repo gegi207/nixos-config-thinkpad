@@ -156,6 +156,8 @@
     gnumake
     jdk25
     thonny
+    vim
+    neovim
 
     # Gaming
     steam
@@ -198,6 +200,7 @@
     dejavu_fonts
     nerd-fonts.jetbrains-mono
     inter
+    iosevka
   ];
   fonts.fontDir.enable = true;
 
