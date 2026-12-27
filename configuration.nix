@@ -107,7 +107,7 @@
   services.displayManager.defaultSession = "xfce";
   services.displayManager.sddm = {
     enable = true;
-    theme = "sddm-sugar-dark-theme";
+    theme = "sugar-dark";
     extraPackages = [ pkgs.sddm-sugar-dark ];
   };
 
