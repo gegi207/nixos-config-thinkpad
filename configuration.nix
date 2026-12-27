@@ -107,8 +107,8 @@
   services.displayManager.defaultSession = "xfce";
   services.displayManager.sddm = {
     enable = true;
-    theme = "sugar-dark";
-    extraPackages = [ pkgs.sddm-sugar-dark ];
+    theme = "sddm-astronaut-theme";
+    extraPackages = [ pkgs.sddm-astronaut pkgs.kdePackages.qtmultimedia ];
   };
 
   # Dopustenje za propriatery programe
@@ -196,7 +196,8 @@
     rofi
     xfce4-whiskermenu-plugin
     xfce4-docklike-plugin
-    sddm-sugar-dark
+    sddm-astronaut
+    kdePackages.qtmultimedia
   ];
 
   # Fontovi
