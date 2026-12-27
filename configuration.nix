@@ -105,7 +105,11 @@
     };
   };
   services.displayManager.defaultSession = "xfce";
-  services.displayManager.sddm.enable = true;
+  services.displayManager.sddm = {
+    enable = true;
+    theme = "sddm-sugar-dark-theme";
+    extraPackages = [ pkgs.sddm-sugar-dark ];
+  };
 
   # Dopustenje za propriatery programe
   nixpkgs.config.allowUnfree = true;
@@ -185,13 +189,14 @@
     geany
     kdePackages.kde-cli-tools
 
-    # XFCE themeovi
+    # XFCE / SDDM themeovi
     arc-theme
     papirus-icon-theme
     bibata-cursors
     rofi
     xfce4-whiskermenu-plugin
     xfce4-docklike-plugin
+    sddm-sugar-dark
   ];
 
   # Fontovi
