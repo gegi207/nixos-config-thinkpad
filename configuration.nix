@@ -166,7 +166,6 @@
     # Gaming
     steam
     prismlauncher
-    lutris
 
     # Texting
     viber
