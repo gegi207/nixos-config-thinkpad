@@ -1,9 +1,10 @@
 {
-  description = "NixOS configuration with Google Calendar and Outlook app windows";
+  description = "NixOS configuration with Google Calendar and Outlook app windows, and wih fetch";
 
   inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
+  inputs.fetch.url = "github:areofyl/fetch";
 
-  outputs = { self, nixpkgs, ... }: {
+  outputs = { self, nixpkgs, fetch, ... }: {
     nixosConfigurations.djuro-laptop-thinkpad = nixpkgs.lib.nixosSystem {
       system = "x86_64-linux";
       modules = [
@@ -12,6 +13,7 @@
           nix.settings.experimental-features = [ "nix-command" "flakes" ];
 
           environment.systemPackages = [
+            fetch.packages.${pkgs.stdenv.hostPlatform.system}.default
             pkgs.chromium
             (pkgs.makeDesktopItem {
               name = "google-calendar";
