@@ -141,12 +141,13 @@
     nicotine-plus
     kdePackages.kdenlive
     kdePackages.dolphin
+    kdePackages.ark
     galculator
     rnote
     geogebra
     chatgpt
     pinta
-
+    
     # Office programi
     thunderbird
     libreoffice-qt
